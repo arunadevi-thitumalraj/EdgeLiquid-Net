@@ -1,0 +1,12 @@
+Deprecated==3.0.1
+autograd==1.9.1
+cma==4.6.0
+matplotlib==3.10.8
+moocore==0.3.2
+ncps==1.0.1
+numpy==2.3.5
+pandas==2.2.3
+pymoo==0.6.2.1
+scikit-learn==1.8.0
+scipy==1.17.0
+xgboost-cpu==3.5.0
